@@ -127,6 +127,12 @@ h2.label:first-child{margin-top:0}
 .stat b{display:block;font-size:24px;line-height:1.2;color:#171717;font-weight:700}
 .stat span{display:block;margin-top:6px;font-size:12.5px;line-height:1.45;color:#737373}
 @media(max-width:600px){.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){padding-left:0;border-left:0}.stat:nth-child(n+3){border-top:1px solid #0000001a}}
+.points{list-style:none;padding:0}
+.points li{padding:16px 0 16px 18px;border-left:2px solid #e5e5e5}
+.points li+li{margin-top:4px}
+.points li:hover{border-left-color:#171717}
+.points h3{font-size:13px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:#171717;margin-bottom:6px}
+.points p{font-size:16px;line-height:1.7}
 .site-footer{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font-size:14px;color:#737373;margin-top:52px}
 .site-footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9999;transition:color .2s}
 .site-footer a:hover{color:#171717}
@@ -168,8 +174,20 @@ h2.label:first-child{margin-top:0}
   <section class="view" id="view-about" data-view="about">
     <div class="copy">
       <p>I'm a master's student in computer science at <a href="https://cs.vt.edu" target="_blank" rel="noopener">Virginia Tech</a>, graduating May 2027 and looking for SWE, ML/AI and FDE roles.</p>
-      <p>I work on backdoor attacks and defenses. I built a training-free detector for backdoored inputs to VLA robot policies (AUROC 0.83–1.00 across OpenVLA, OpenVLA-OFT and π0-FAST), and benchmarked 7 backdoor attacks against 6 SOTA detectors on Stable Diffusion, where ours held detection near chance.</p>
-      <p>Before that, I spent 1.5 years as a client-facing React Native developer at <a href="https://www.deloitte.com" target="_blank" rel="noopener">Deloitte</a>, and published an <a href="https://www.isca-archive.org/interspeech_2024/samptur24_interspeech.html" target="_blank" rel="noopener">Interspeech 2024 oral paper</a> from my research internship at <a href="https://iisc.ac.in" target="_blank" rel="noopener">IISc</a>.</p>
+      <ul class="points">
+        <li>
+          <h3>Embodied AI security</h3>
+          <p>Built a training-free runtime detector that flags backdoored inputs to vision-language-action robot policies from their cross-modal attention maps: AUROC 0.83–1.00 across 4 attacks and 3 backbones (OpenVLA, OpenVLA-OFT, π0-FAST) in LIBERO.</p>
+        </li>
+        <li>
+          <h3>Generative AI red-teaming</h3>
+          <p>Co-developed a backdoor attack on Stable Diffusion with an adaptive layer-regularization loss (via PyTorch hooks), positive/negative training and multi-GPU fine-tuning. In a 42-evaluation benchmark (7 attacks × 6 SOTA detectors), every published attack got caught; ours held detection near chance (AUROC 0.36–0.61).</p>
+        </li>
+        <li>
+          <h3>Client brief to production</h3>
+          <p>1.5 years at <a href="https://www.deloitte.com" target="_blank" rel="noopener">Deloitte</a> working directly with a major Indian retailer's business teams and shipping their React Native apps, including a geo-tagged checklist that replaced a paid vendor app and saved $100K a year.</p>
+        </li>
+      </ul>
       <div class="stats" role="list">
         <div class="stat" role="listitem"><b>3</b><span>papers: 2 under review at CVPR 2027, Interspeech 2024 oral</span></div>
         <div class="stat" role="listitem"><b>42</b><span>evaluations: 7 backdoor attacks × 6 SOTA detectors on Stable Diffusion</span></div>
