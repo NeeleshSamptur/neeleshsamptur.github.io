@@ -152,7 +152,7 @@ h2.label:first-child{margin-top:0}
   <header class="site-header">
     <h1 class="site-name">Neelesh Samptur</h1>
     <p class="tagline">Software engineer &amp; AI researcher · M.Eng. CS, Virginia Tech · Blacksburg, VA</p>
-    <p class="status"><i aria-hidden="true"></i>Open to full-time roles from January 2027</p>
+    <p class="status"><i aria-hidden="true"></i>Open to full-time roles from May 2027</p>
     <p class="contact-row"><a href="mailto:nsamptur@vt.edu">nsamptur@vt.edu</a><a href="https://www.linkedin.com/in/neeleshsamptur/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/NeeleshSamptur/" target="_blank" rel="noopener">GitHub</a></p>
     <nav class="primary-nav" aria-label="Primary">
       <a href="#about" data-view="about">About</a>
@@ -167,16 +167,16 @@ h2.label:first-child{margin-top:0}
   <!-- About -->
   <section class="view" id="view-about" data-view="about">
     <div class="copy">
-      <p>I'm a master's student in computer science at <a href="https://cs.vt.edu" target="_blank" rel="noopener">Virginia Tech</a>. I graduate in December 2026, and I mostly work on AI security.</p>
-      <p>My research looks at backdoor attacks and defenses in generative AI. I built a backdoor attack on Stable Diffusion that slipped past every state-of-the-art defense, and a lightweight, training-free detector that catches backdoored inputs to Vision-Language-Action robot policies with AUROC above 0.95.</p>
-      <p>Before Virginia Tech, I was an analyst at <a href="https://www.deloitte.com" target="_blank" rel="noopener">Deloitte</a>, building React Native apps for India's leading retail lifestyle company. Earlier, as a research intern at the <a href="https://iisc.ac.in" target="_blank" rel="noopener">Indian Institute of Science</a>, I worked on dysarthric speech in ALS patients, which became an <a href="https://www.isca-archive.org/interspeech_2024/samptur24_interspeech.html" target="_blank" rel="noopener">Interspeech 2024 oral paper</a>. I did my undergrad at <a href="https://www.pes.edu" target="_blank" rel="noopener">PES University</a>.</p>
+      <p>I'm a master's student in computer science at <a href="https://cs.vt.edu" target="_blank" rel="noopener">Virginia Tech</a>. I graduate in May 2027, and I mostly work on AI security.</p>
+      <p>My research is on backdoors: hidden triggers planted in a model during training. I built a detector that flags backdoored inputs to robot policies by reading their attention maps, and before that I helped build a backdoor attack on Stable Diffusion that none of the existing detectors could catch.</p>
+      <p>Before grad school I spent a year and a half at <a href="https://www.deloitte.com" target="_blank" rel="noopener">Deloitte</a> building React Native apps for a large Indian retail company. Earlier, as a research intern at the <a href="https://iisc.ac.in" target="_blank" rel="noopener">Indian Institute of Science</a>, I worked on dysarthric speech in ALS patients, which became an <a href="https://www.isca-archive.org/interspeech_2024/samptur24_interspeech.html" target="_blank" rel="noopener">Interspeech 2024 oral paper</a>. I did my undergrad at <a href="https://www.pes.edu" target="_blank" rel="noopener">PES University</a>.</p>
       <div class="stats" role="list">
         <div class="stat" role="listitem"><b>3</b><span>papers: 2 under review at CVPR 2027, Interspeech 2024 oral</span></div>
-        <div class="stat" role="listitem"><b>&gt;0.95</b><span>AUROC detecting backdoors in VLA robot policies</span></div>
+        <div class="stat" role="listitem"><b>6 / 6</b><span>state-of-the-art detectors our Stable Diffusion attack evaded</span></div>
         <div class="stat" role="listitem"><b>$100K</b><span>saved per year by a feature I shipped at Deloitte</span></div>
         <div class="stat" role="listitem"><b>4.0</b><span>GPA, M.Eng. Computer Science at Virginia Tech</span></div>
       </div>
-      <p class="note">I'm looking for full-time roles in AI research, data engineering and software development, starting January 2027. Feel free to <a href="mailto:nsamptur@vt.edu">reach out</a>.</p>
+      <p class="note">I'm looking for full-time roles in AI research, data engineering and software development, starting May 2027. Feel free to <a href="mailto:nsamptur@vt.edu">reach out</a>.</p>
     </div>
   </section>
 
@@ -184,16 +184,26 @@ h2.label:first-child{margin-top:0}
   <section class="view" id="view-timeline" data-view="timeline" hidden>
     <ol class="timeline-list">
       <li class="timeline-item">
+        <button class="timeline-button" aria-expanded="false">
+          <span class="timeline-label">2025 – 27</span>
+          <span class="timeline-title">M.Eng. Computer Science, Virginia Tech<small>4.0 / 4.0 GPA · Jan 2025 – May 2027</small></span>
+          <span class="chevron" aria-hidden="true">⌄</span>
+        </button>
+        <div class="timeline-details"><div><ul>
+          <li>Coursework: Machine Learning, Natural Language Processing, AI Privacy &amp; Security, Frontier AI Systems, Big Data Engineering.</li>
+          <li>AI Seminar (Spring 2026): SFT, PPO, DPO, GRPO, reinforcement learning, KV-cache, LoRA, LLMs.</li>
+        </ul></div></div>
+      </li>
+      <li class="timeline-item">
         <button class="timeline-button" aria-expanded="true">
-          <span class="timeline-label">2025 – 26</span>
-          <span class="timeline-title">Graduate Researcher, Virginia Tech<small>AI security · Blacksburg, VA</small></span>
+          <span class="timeline-label">2026</span>
+          <span class="timeline-title">Graduate Researcher, Virginia Tech<small>Backdoor detection for robot policies · May – Sep 2026</small></span>
           <span class="chevron" aria-hidden="true">⌄</span>
         </button>
         <div class="timeline-details open"><div><ul>
-          <li>Detected state-of-the-art backdoor attacks (GoBA, BadVLA) on VLA robot policies (OpenVLA-OFT, OpenVLA) at AUROC &gt; 0.95 in LIBERO / MuJoCo simulation.</li>
-          <li>Built a lightweight, training-free Frobenius-norm detector over text→image cross-modal attention that screens untrusted open-source checkpoints without a clean reference model.</li>
-          <li>Built a backdoor attack on Stable Diffusion v1.4 that evaded every SOTA defense, cutting the strongest defense's AUROC to 0.53 (vs. the 0.85–0.99 it achieves against other attacks).</li>
-          <li>Kept the attack stealthy with a multi-token trigger strategy and a custom cross-attention regularization loss, leaving no measurable separation between triggered and benign activations (confirmed via t-SNE).</li>
+          <li>Built a training-free runtime detector that flags backdoored inputs to vision-language-action (VLA) robot policies from their cross-modal attention maps.</li>
+          <li>Reached AUROC 0.83–1.00 across 4 backdoor attacks and 3 VLA backbones (OpenVLA, OpenVLA-OFT, π0-FAST) in LIBERO simulation.</li>
+          <li>Evaluated the 4 backdoored models in closed-loop robot simulation, measuring clean task success and attack success rate before applying the detector.</li>
         </ul></div></div>
       </li>
       <li class="timeline-item">
@@ -210,12 +220,13 @@ h2.label:first-child{margin-top:0}
       <li class="timeline-item">
         <button class="timeline-button" aria-expanded="false">
           <span class="timeline-label">2025 – 26</span>
-          <span class="timeline-title">M.Eng. Computer Science, Virginia Tech<small>4.0 / 4.0 GPA · Jan 2025 – Dec 2026</small></span>
+          <span class="timeline-title">Graduate Researcher, Virginia Tech<small>Backdoor attacks on text-to-image models · Sep 2025 – Apr 2026</small></span>
           <span class="chevron" aria-hidden="true">⌄</span>
         </button>
         <div class="timeline-details"><div><ul>
-          <li>Coursework: Machine Learning, Big Data Engineering, AI Privacy &amp; Security, Software Engineering.</li>
-          <li>AI Seminar (Spring 2026): SFT, PPO, DPO, GRPO, reinforcement learning, KV-cache, LoRA, LLMs.</li>
+          <li>Benchmarked 6 published backdoor attacks and our own against 6 state-of-the-art detector configurations on Stable Diffusion v1.4 (42 evaluations), measuring attack success rate, false activation rate, FID and detection AUROC.</li>
+          <li>Every existing attack was caught by at least one detector (AUROC up to 0.99); ours stayed near chance (0.36–0.61).</li>
+          <li>Fine-tuned the model with multi-GPU training, using custom losses, an adaptive layer regularization loss (via PyTorch hooks) and positive/negative training, leaving no measurable separation between triggered and benign activations (t-SNE).</li>
         </ul></div></div>
       </li>
       <li class="timeline-item">
@@ -283,8 +294,9 @@ h2.label:first-child{margin-top:0}
     <h2 class="label">Skills</h2>
     <dl class="skills">
       <dt>Languages</dt><dd>Python, JavaScript, SQL, MATLAB, Java, C</dd>
-      <dt>ML / AI</dt><dd>PyTorch, Hugging Face, Diffusers, Stable Diffusion, Transformers, cross-attention, VLA models, fine-tuning, adversarial ML, backdoor attacks &amp; defenses</dd>
-      <dt>Engineering</dt><dd>React Native, React, Node.js, Flask, PySpark, Docker, RabbitMQ, PostgreSQL, SQLite, AWS S3, REST APIs, Git, Android Studio, Xcode</dd>
+      <dt>ML / AI</dt><dd>AI security, backdoor attacks &amp; detection, red-teaming, mechanistic interpretability (attention maps, PyTorch hooks), model evaluation (AUROC, ASR, FAR, FID), LLM-as-a-judge, VLA models (OpenVLA, OpenVLA-OFT, π0-FAST), LIBERO, Stable Diffusion, multi-GPU fine-tuning, agentic workflows</dd>
+      <dt>Frameworks</dt><dd>PyTorch, Hugging Face, Diffusers, scikit-learn, Pandas, NumPy, NLTK, PySpark, LangGraph, Ollama</dd>
+      <dt>Engineering</dt><dd>React Native, React, Node.js, Flask, REST APIs, Docker, RabbitMQ, PostgreSQL, SQLite, AWS S3, Git, Linux, Android Studio, Xcode, Postman</dd>
     </dl>
   </section>
 
