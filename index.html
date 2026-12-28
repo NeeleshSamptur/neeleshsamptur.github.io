@@ -135,6 +135,10 @@ h2.label:first-child{margin-top:0}
 .points li:hover{border-left-color:#171717}
 .points h3{font-size:13px;font-weight:400;letter-spacing:.08em;text-transform:uppercase;color:#171717;margin-bottom:6px}
 .points p{font-size:16px;line-height:1.7}
+.points li,.stats .stat{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+.points li:nth-child(1){animation-delay:.08s}.points li:nth-child(2){animation-delay:.16s}.points li:nth-child(3){animation-delay:.24s}
+.stats .stat:nth-child(1){animation-delay:.32s}.stats .stat:nth-child(2){animation-delay:.38s}.stats .stat:nth-child(3){animation-delay:.44s}.stats .stat:nth-child(4){animation-delay:.5s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .site-footer{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;font-size:14px;color:#737373;margin-top:52px}
 .site-footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9999;transition:color .2s}
 .site-footer a:hover{color:#171717}
@@ -149,7 +153,7 @@ h2.label:first-child{margin-top:0}
   .timeline-label{width:100%;font-size:14px}
   .timeline-details ul{padding-left:20px}
 }
-@media(prefers-reduced-motion:reduce){.view,.timeline-details,.chevron{animation:none;transition:none}}
+@media(prefers-reduced-motion:reduce){.view,.timeline-details,.chevron,.points li,.stats .stat{animation:none;transition:none}}
 </style>
 </head>
 <body>
