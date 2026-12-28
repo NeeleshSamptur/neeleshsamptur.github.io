@@ -181,7 +181,7 @@ h2.label:first-child{margin-top:0}
         </li>
         <li>
           <h3>Generative AI red-teaming</h3>
-          <p>Co-developed a backdoor attack on Stable Diffusion with an adaptive layer-regularization loss (via PyTorch hooks), positive/negative training and multi-GPU fine-tuning. In a 42-evaluation benchmark (7 attacks × 6 SOTA detectors), every published attack got caught; ours held detection near chance (AUROC 0.36–0.61).</p>
+          <p>Built a backdoor attack on Stable Diffusion with an adaptive layer-regularization loss (via PyTorch hooks), positive/negative training and multi-GPU fine-tuning. In a 42-evaluation benchmark (7 attacks × 6 SOTA detectors), every published attack got caught; mine held detection near chance (AUROC 0.36–0.61).</p>
         </li>
         <li>
           <h3>Client brief to production</h3>
@@ -242,8 +242,8 @@ h2.label:first-child{margin-top:0}
           <span class="chevron" aria-hidden="true">⌄</span>
         </button>
         <div class="timeline-details"><div><ul>
-          <li>Benchmarked 6 published backdoor attacks and our own against 6 state-of-the-art detector configurations on Stable Diffusion v1.4 (42 evaluations), measuring attack success rate, false activation rate, FID and detection AUROC.</li>
-          <li>Every existing attack was caught by at least one detector (AUROC up to 0.99); ours stayed near chance (0.36–0.61).</li>
+          <li>Benchmarked 6 published backdoor attacks and my own against 6 state-of-the-art detector configurations on Stable Diffusion v1.4 (42 evaluations), measuring attack success rate, false activation rate, FID and detection AUROC.</li>
+          <li>Every existing attack was caught by at least one detector (AUROC up to 0.99); mine stayed near chance (0.36–0.61).</li>
           <li>Fine-tuned the model with multi-GPU training, using custom losses, an adaptive layer regularization loss (via PyTorch hooks) and positive/negative training, leaving no measurable separation between triggered and benign activations (t-SNE).</li>
         </ul></div></div>
       </li>
